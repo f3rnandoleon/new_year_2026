@@ -8,7 +8,7 @@ const messageLines = document.querySelectorAll(".message-card .line");
 let soundEnabled = false;
 
 /* 🕛 Medianoche Bolivia (UTC-4) */
-const targetDate = new Date("2026-01-01T00:00:00-04:00");
+const targetDate = new Date("2025-01-01T00:00:00-04:00");
 
 function updateCountdown() {
   const now = new Date();
